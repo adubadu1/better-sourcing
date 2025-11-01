@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Better Sourcing</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div id="app">
+      <h2>AI RFQ Assistant</h2>
+
+      <label for="product">Describe product or what you want to source</label>
+      <textarea id="product" rows="5" placeholder="e.g. Organic canned chickpeas, 400g, private label"></textarea>
+
+      <div class="controls">
+        <button id="prepare">Prepare RFQ (find suppliers + draft)</button>
+      </div>
+
+      <section>
+        <h3>RFQ Draft</h3>
+        <pre id="draft">(press Prepare RFQ)</pre>
+        <div style="margin-top:8px">
+          <button id="openGmail" disabled>Open Gmail Compose</button>
+          <button id="sendNow" disabled>Send Now (via Gmail)</button>
+        </div>
+      </section>
+
+      <section>
+        <h3>Matching Suppliers <small id="supplierCount"></small></h3>
+        <ul id="suppliers"></ul>
+      </section>
+
+      <section>
+        <h3>Your Info (optional — used to personalize emails)</h3>
+        <div style="display:flex;flex-direction:column;gap:6px">
+          <input id="senderName" placeholder="Your Name (e.g. Alex Lee)" style="width:100%">
+          <input id="senderCompany" placeholder="Your Company (e.g. Acme Foods)" style="width:100%">
+          <input id="senderTitle" placeholder="Your Job Title (e.g. Sourcing Manager)" style="width:100%">
+          <input id="senderPhone" placeholder="Your Phone Number" style="width:100%">
+          <input id="senderEmail" placeholder="Your Email Address" style="width:100%">
+        </div>
+      </section>
+
+      <div style="margin-top:8px">
+        <label for="gmailToken">Gmail Access Token (optional for direct send)</label>
+        <input id="gmailToken" placeholder="Paste OAuth access_token here (optional)" style="width:100%">
+      </div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

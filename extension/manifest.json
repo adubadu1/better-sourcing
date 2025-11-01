@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Better Sourcing — RFQ AI Assistant",
+  "version": "0.1.0",
+  "description": "MVP Chrome extension to generate and send RFQs to suppliers using AI.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Better Sourcing"
+  },
+  "permissions": [
+    "storage",
+    "activeTab",
+    "identity"
+  ],
+  "host_permissions": [
+    "http://localhost:3000/*"
+  ]
+
+  ,
+  "oauth2": {
+    "client_id": "590802367040-3ivb1p8vkpp95kflogi8i1er4gf9g99n.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/gmail.send",
+      "email",
+      "profile"
+    ]
+  }
+}

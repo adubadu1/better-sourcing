@@ -1,0 +1,27 @@
+# Node
+node_modules/
+server/node_modules/
+
+# Env files
+.env
+server/.env
+
+# Logs
+*.log
+server.log
+
+# Mac
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Data
+database.csv
+
+# Build
+dist/
+
+# OS files
+Thumbs.db
